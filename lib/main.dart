@@ -9,7 +9,7 @@ import 'package:go_router/go_router.dart';
 
 
 GoRouter router = GoRouter(
-  initialLocation: '/',
+  initialLocation: '/details',
   routes: [
     GoRoute(
       path: '/data_entry',
@@ -23,10 +23,7 @@ GoRouter router = GoRouter(
       path: '/enter_number',
       builder: (context, state) => EnterNumberPage(),
     ),
-    GoRoute(
-      path: '/',
-      builder: (context, state) => OnBoarding(),
-    ),
+
     GoRoute(
       path: '/home',
       builder: (context, state) => HomeView(),
@@ -34,6 +31,9 @@ GoRouter router = GoRouter(
     GoRoute(
       path: '/details',
       builder: (context, state) => MoreDetails(),
+    ), GoRoute(
+      path: '/',
+      builder: (context, state) => OnBoarding(),
     ),
   ],
 );

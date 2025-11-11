@@ -37,7 +37,7 @@ class SearchItem extends StatelessWidget {
             ],
           ),
         ),
-        SizedBox(width: 16),
+        SizedBox(width: 8),
         SvgPicture.asset("TravelAssets/icons/notifications.svg"),
       ],
     );
